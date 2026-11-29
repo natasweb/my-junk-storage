@@ -100,3 +100,17 @@
   - https://www.gamespark.jp/article/2026/11/27/175348.html
 - 日本人の“相づちと間”を再現した会話AI「Haru-4B」を国内ベンチャーが無償公開。Sidon活用。電話で会話できる（生成AIクローズアップ）
   - https://www.techno-edge.net/article/2026/11/26/5819.html
+- narifuri × 『攻殻機動隊 THE GHOST IN THE SHELL』：第２弾 発売
+  - https://prtimes.jp/main/html/rd/p/000000020.000136485.html
+- gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証
+  - https://tech.findy.co.jp/entry/2026/11/27/070000
+- ウクライナ、日本政府の支援で世界銀行から４億５０００万ドルを受領
+  - https://www.ukrinform.jp/rubric-economy/4189192-ukuraina-ri-ben-zheng-funo-zhi-yuande-shi-jie-yin-xingkarayiwandoruwo-shou-ling.html
+- 運ゲーかと思いきや実力ゲー。ローグライトシューティング『ガンズタワー』の“不運をプレイヤースキルでねじ伏せる快感”がたまらない
+  - https://www.famitsu.com/article/202611/94555
+- 週末にまとめていたチェーン注油が、出勤前の玄関先で済むようになった
+  - https://www.lifehacker.jp/article/machi-ya-cha-additional5-948277/
+- 'Rustil: Eternal Labyrinth Castle'
+  - https://store.steampowered.com/app/2162820/%E8%92%90%E5%91%BD%E3%81%AE%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%AB_%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%BF%B7%E5%AE%AE%E5%9F%8E/
+- 名医がすすめる「本当に効く漢方薬」の実名 インフル、ノロ、風邪、頭痛、整腸、不眠…副作用が少なく万病に効果
+  - https://l.smartnews.com/m-8Vkh8836/xv00IF
