@@ -28,10 +28,6 @@
   - https://l.smartnews.com/m-8AypK2Lm/PmnHja
 - AWSにログインする方法8選
   - https://zenn.dev/aws_japan/articles/aws-login-methods
-- 世界中に熱狂的なファンを持つ「攻殻機動隊 THE GHOST IN THE SHELL」の公式クレジットカードを提供開始
-  - https://prtimes.jp/main/html/rd/p/000000366.000073456.html
-- 『攻殻機動隊』新作アニメの制作が開始。『攻殻機動隊 THE GHOST IN THE SHELL』に続き、サイエンスSARUがアニメーション制作を担当
-  - https://www.famitsu.com/article/202610/91916
 - がんばらない運動という新ジャンル。スマホを見ながら足が自動で歩くウォーキングマシンを試しました
   - https://www.lifehacker.jp/article/machi-ya-arukiwalk-review2-971237/
 - 冤罪で7年間鉱山送りされた俺ダンジョンガチャで復讐します Re
@@ -44,36 +40,20 @@
   - https://kakuyomu.jp/works/16818622176574239988
 - わらび餅がたっぷり1kg入った「業務用 本造り笑来美餅」を買ったので食べてみた、常温保存できる高品質わらび餅
   - https://gigazine.net/news/20261027-bashoudo-warabimochi/
-- 旅行の荷づくりがラクになった。DODの「3分割バッグ」は整理が苦手な私の味方
-  - https://www.lifehacker.jp/article/2610-dod-mittsu-wakebukuro/
 - 全人類に行ってほしい「比較的行きやすい秘境温泉」が最高なんだよ / 北温泉旅館
   - https://getnews.jp/archives/3752429
-- 裾ヒモ付き 米軍 40’s デニムデッキパーカー
-  - https://karakubuy.com/collections/sweatshirt-hoodie-1/products/krk-gsh-hvcswy0708
 - 完全オフライン・無制限の「日本発翻訳AI」無償公開でゲーマー向けツールも登場/総勢50人登場の『キン肉マン令和復活編』買い切りで配信/操作性にこだわった1,000回遊べるターン制ローグライクRPG『勇者ローグ』が発売【週刊スパラン11/6～】
   - https://www.gamespark.jp/article/2026/11/15/174886.html
 - 「歴20年ほどになりますが、とても良い街」 “本当に住みやすいと思う東京都の市区町村”ランキング上位に「気持ちよく挨拶してくれる人が多い」「都会と田舎の狭間みたい」の声
   - https://l.smartnews.com/m-8SOpRatq/an7d4v
 - 美味しいジンギスカンと天然ジビエを買うならココ。
   - https://www.jingisu.com/?gad_source=1&gad_campaignid=19579846218&gbraid=0AAAAADwZ5ETNT2wifUJdMVElIXG91u-NI&gclid=Cj0KCQiA8OrXBhDEARIsAECtlx5-DMlMCe1_euVlyJtnUvnnQAmrpcE3fCWsMc-Kr3GGMAS_aGDaw3caAlnfEALw_wcB
-- AWS、デプロイ速度が最大4倍になる「AWS CloudFormation Expressモード」を提供開始
-  - https://www.publickey1.jp/blog/26/aws4aws_cloudformation_express.html
 - MCPにエンタープライズ向け新機能、アクセスを一括管理できる「Enterprise-Managed Authorization（EMA）extension」が安定版として利用可能に
   - https://www.publickey1.jp/blog/26/mcpenterprise-managed_authorizationemaextension.html
 - AWS、コードだけでなくインフラ構成とビジネスコンテキストも理解した上で脆弱性を推論する「AWS Contiuum」発表。特定のAIモデルに依存せず
   - https://www.publickey1.jp/blog/26/awsaws_contiuumai.html
 - AWS、AIエージェントがリポジトリを自動スキャンして技術的負債を指摘してくれる「AWS Transform – continuous modernization」プレビュー公開
   - https://www.publickey1.jp/blog/26/awsaiaws_transform_continuous_modernization.html
-- あなたのAWSのコストの問題がどこにあるか、AIが教えてくれる「AWS FinOps Agent」パブリックプレビュー開始
-  - https://www.publickey1.jp/blog/26/awsaiaws_finops_agent.html
-- Rust製の高速なJavaScriptバンドラ「Rolldown」がバージョン1.0に到達。ビルドツールVite 8.0で採用
-  - https://www.publickey1.jp/blog/26/rustjavascriptrolldown10vite_80.html
-- カード×拠点構築×オートチェス「Kingdoms Assemble」デモ版がSteamで配信！カードで国を築き、非同期PvPで覇を競え
-  - https://www.gamer.ne.jp/news/202611180038/
-- Node.js、Dateに代わる日時処理「Temporal」がデフォルト有効化。TemporalはChrome/Edge/Firefox/Node.jsで利用可能に
-  - https://www.publickey1.jp/blog/26/nodejsdatetemporaltemporalchromeedgefirefoxnodejs.html
-- ［速報］Google、AIエージェントをローコードで作れる「Agent Studio」含むAIエージェント基盤「Gemini Enterprise Agent
-  - https://www.publickey1.jp/blog/26/googleaiagent_studioaigemini_enterprise_agent_platform.html
 - 相次ぐOSSの脆弱性に、とりあえずクラウドWAF入れるだけでだいぶ違う話+Rootlessコンテナもいいぞ
   - https://zenn.dev/kusuke/articles/98e178e6824cac
 - Kiro IDEでDev Containerを利用
@@ -96,21 +76,23 @@
   - https://gamemakers.jp/article/2026_11_25_151764/
 - パスワード管理アプリ「Bitwarden」がWindows 11/macOSのパスキー機能と統合
   - https://forest.watch.impress.co.jp/docs/news/2159319.html
-- 人気美女デッキ構築型ローグライク続編『NEOVERSE 2』早期アクセス開始を12月16日に延期―意見を受けたアートの見直し＆改善へ
-  - https://www.gamespark.jp/article/2026/11/27/175348.html
 - 日本人の“相づちと間”を再現した会話AI「Haru-4B」を国内ベンチャーが無償公開。Sidon活用。電話で会話できる（生成AIクローズアップ）
   - https://www.techno-edge.net/article/2026/11/26/5819.html
-- narifuri × 『攻殻機動隊 THE GHOST IN THE SHELL』：第２弾 発売
-  - https://prtimes.jp/main/html/rd/p/000000020.000136485.html
 - gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証
   - https://tech.findy.co.jp/entry/2026/11/27/070000
 - ウクライナ、日本政府の支援で世界銀行から４億５０００万ドルを受領
   - https://www.ukrinform.jp/rubric-economy/4189192-ukuraina-ri-ben-zheng-funo-zhi-yuande-shi-jie-yin-xingkarayiwandoruwo-shou-ling.html
-- 運ゲーかと思いきや実力ゲー。ローグライトシューティング『ガンズタワー』の“不運をプレイヤースキルでねじ伏せる快感”がたまらない
-  - https://www.famitsu.com/article/202611/94555
 - 週末にまとめていたチェーン注油が、出勤前の玄関先で済むようになった
   - https://www.lifehacker.jp/article/machi-ya-cha-additional5-948277/
-- 'Rustil: Eternal Labyrinth Castle'
-  - https://store.steampowered.com/app/2162820/%E8%92%90%E5%91%BD%E3%81%AE%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%AB_%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%BF%B7%E5%AE%AE%E5%9F%8E/
 - 名医がすすめる「本当に効く漢方薬」の実名 インフル、ノロ、風邪、頭痛、整腸、不眠…副作用が少なく万病に効果
   - https://l.smartnews.com/m-8Vkh8836/xv00IF
+- MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表
+  - https://www.publickey1.jp/blog/26/mcp39.html
+- 正統派欧風カレーやカレーつけ麺など、カレー好きにははずせないお店が続々登場
+  - https://magazine.tabelog.com/articles/510773
+- 『ボンバーマン』×スラヴ神話の異色アクション『BABA YAGA』を試遊！日本語対応にも前向きな開発者に話を聞いた
+  - https://www.gamespark.jp/article/2026/11/30/175448.html
+- ソフトウェアファクトリのオーケストレーター、taisanを公開した
+  - https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46
+- Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ
+  - https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup
