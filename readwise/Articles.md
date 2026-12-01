@@ -20,8 +20,6 @@
   - https://zenn.dev/rhosokawa/articles/d0a958c17c2820
 - 【人気記事はこちらをチェック！】
   - https://www.buzzfeed.com/jp/mayumioowada/fried-nagaimo-aonori
-- 「日本アニメ映画史に残る大傑作」「一度観たらしばらく観られなくなるくらいの衝撃」――弱冠29歳の監督が描く『我々は宇宙人』が「小学生時代の記憶の扉」をこじ開ける【レビュー】
-  - https://l.smartnews.com/m-8yY3mZJ6/niyZHd
 - 「ずば抜けて家賃安いな」 東京23区内で“面積あたりの家賃が安い駅”第1位に「とても住みやすい平和な街」「ディズニーランドに近い」の声
   - https://l.smartnews.com/m-8A9b573i/fvT2H9
 - 「何もかも便利で良かった」 東京駅30分以内で“家賃相場が安い駅”第1位に「ゆったりした空気感でストレスゼロ」「商業施設が多くて住みやすい」
@@ -42,32 +40,20 @@
   - https://gigazine.net/news/20261027-bashoudo-warabimochi/
 - 全人類に行ってほしい「比較的行きやすい秘境温泉」が最高なんだよ / 北温泉旅館
   - https://getnews.jp/archives/3752429
-- 完全オフライン・無制限の「日本発翻訳AI」無償公開でゲーマー向けツールも登場/総勢50人登場の『キン肉マン令和復活編』買い切りで配信/操作性にこだわった1,000回遊べるターン制ローグライクRPG『勇者ローグ』が発売【週刊スパラン11/6～】
-  - https://www.gamespark.jp/article/2026/11/15/174886.html
 - 「歴20年ほどになりますが、とても良い街」 “本当に住みやすいと思う東京都の市区町村”ランキング上位に「気持ちよく挨拶してくれる人が多い」「都会と田舎の狭間みたい」の声
   - https://l.smartnews.com/m-8SOpRatq/an7d4v
 - 美味しいジンギスカンと天然ジビエを買うならココ。
   - https://www.jingisu.com/?gad_source=1&gad_campaignid=19579846218&gbraid=0AAAAADwZ5ETNT2wifUJdMVElIXG91u-NI&gclid=Cj0KCQiA8OrXBhDEARIsAECtlx5-DMlMCe1_euVlyJtnUvnnQAmrpcE3fCWsMc-Kr3GGMAS_aGDaw3caAlnfEALw_wcB
-- MCPにエンタープライズ向け新機能、アクセスを一括管理できる「Enterprise-Managed Authorization（EMA）extension」が安定版として利用可能に
-  - https://www.publickey1.jp/blog/26/mcpenterprise-managed_authorizationemaextension.html
 - AWS、コードだけでなくインフラ構成とビジネスコンテキストも理解した上で脆弱性を推論する「AWS Contiuum」発表。特定のAIモデルに依存せず
   - https://www.publickey1.jp/blog/26/awsaws_contiuumai.html
 - AWS、AIエージェントがリポジトリを自動スキャンして技術的負債を指摘してくれる「AWS Transform – continuous modernization」プレビュー公開
   - https://www.publickey1.jp/blog/26/awsaiaws_transform_continuous_modernization.html
-- 相次ぐOSSの脆弱性に、とりあえずクラウドWAF入れるだけでだいぶ違う話+Rootlessコンテナもいいぞ
-  - https://zenn.dev/kusuke/articles/98e178e6824cac
-- Kiro IDEでDev Containerを利用
-  - https://zenn.dev/smori/articles/kiro-ide-dev-container-egress-control
 - Orca Botsが良さそう、何ができるのか
   - https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro
-- DHH氏が開発する「Omarchy 4.5」リリース。通常のマルチウィンドウをサポート。最速7秒で導入、Appleシリコン対応、Webアプリ版MS Office用ランチャーなど新機能
-  - https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html
 - Reactはここまで変わった！ メモ化・Effect・アニメーションの最新事情
   - https://ics.media/entry/261119/
 - バイブコーディングのUIを速くする技術12選。Linear・Notion・Raycastのような操作性を実装する
   - https://koiyal.com/blog/vibe-coding-fast-ui-libraries-12
-- なぜ、 このタオルは 1枚で足りるのか？
-  - https://arpebarcelona.jp/pages/arpe-dry-1?utm_source=google&utm_medium=cpc&utm_campaign=23759068074&utm_content=824250616255&utm_term=202420645424&gad_source=1&gad_campaignid=23759068074&gbraid=0AAAAA-nUrikhLNWe_F54QHVJl6xpM7NpX&gclid=Cj0KCQiAiJXYBhD_ARIsAAx2AHnLBGLlYjQQzh4Swy2khyELTnLt822MceYvh7x4fMJcojAkII5a7NYaAoq6EALw_wcB
 - worktreeで並行作業中のエージェントを止めずに、親リポジトリで動作確認する
   - https://zenn.dev/ncdc/articles/7199d618ad4c87
 - AWS WAF の新料金（simplified pricing）と旧料金を試算して比べてみた
@@ -90,9 +76,19 @@
   - https://www.publickey1.jp/blog/26/mcp39.html
 - 正統派欧風カレーやカレーつけ麺など、カレー好きにははずせないお店が続々登場
   - https://magazine.tabelog.com/articles/510773
-- 『ボンバーマン』×スラヴ神話の異色アクション『BABA YAGA』を試遊！日本語対応にも前向きな開発者に話を聞いた
-  - https://www.gamespark.jp/article/2026/11/30/175448.html
 - ソフトウェアファクトリのオーケストレーター、taisanを公開した
   - https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46
 - Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ
   - https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup
+- GRILLER｜耳付きボウル
+  - https://koyosoko.com/products/griller?variant=67343584133195
+- 墨縅｜呑水
+  - https://koyosoko.com/products/sumiodoshi-5
+- お使いのGoogle Pixelの機能がさらに進化。2026年11月版「Pixel Drop」+α
+  - https://jetstream.blog/2026/11/30/pixel-drop-november-2026-dm/
+- ゼロから開発された新しいブラウザー「Ladybird」を試す
+  - https://japan.zdnet.com/article/35255359/
+- 完全オフライン、無制限、53言語対応。「日本発の翻訳AI」無償公開から数日、ゲーマー向けツールも続々登場
+  - https://www.gamespark.jp/article/2026/11/09/174651.html?utm_source=gamespark.jp&utm_medium=article&utm_content=linkcard_8N88DY4T
+- 映画『我々は宇宙人』〈小夏版予告〉解禁！公開初日の9月25日（金）から『我々は宇宙人』展の開催が決定！
+  - https://nothingnew.film/wearealiens/
