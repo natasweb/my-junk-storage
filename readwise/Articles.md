@@ -20,10 +20,6 @@
   - https://zenn.dev/rhosokawa/articles/d0a958c17c2820
 - 【人気記事はこちらをチェック！】
   - https://www.buzzfeed.com/jp/mayumioowada/fried-nagaimo-aonori
-- 「ずば抜けて家賃安いな」 東京23区内で“面積あたりの家賃が安い駅”第1位に「とても住みやすい平和な街」「ディズニーランドに近い」の声
-  - https://l.smartnews.com/m-8A9b573i/fvT2H9
-- 「何もかも便利で良かった」 東京駅30分以内で“家賃相場が安い駅”第1位に「ゆったりした空気感でストレスゼロ」「商業施設が多くて住みやすい」
-  - https://l.smartnews.com/m-8AypK2Lm/PmnHja
 - AWSにログインする方法8選
   - https://zenn.dev/aws_japan/articles/aws-login-methods
 - がんばらない運動という新ジャンル。スマホを見ながら足が自動で歩くウォーキングマシンを試しました
@@ -42,53 +38,51 @@
   - https://getnews.jp/archives/3752429
 - 「歴20年ほどになりますが、とても良い街」 “本当に住みやすいと思う東京都の市区町村”ランキング上位に「気持ちよく挨拶してくれる人が多い」「都会と田舎の狭間みたい」の声
   - https://l.smartnews.com/m-8SOpRatq/an7d4v
-- 美味しいジンギスカンと天然ジビエを買うならココ。
-  - https://www.jingisu.com/?gad_source=1&gad_campaignid=19579846218&gbraid=0AAAAADwZ5ETNT2wifUJdMVElIXG91u-NI&gclid=Cj0KCQiA8OrXBhDEARIsAECtlx5-DMlMCe1_euVlyJtnUvnnQAmrpcE3fCWsMc-Kr3GGMAS_aGDaw3caAlnfEALw_wcB
-- AWS、コードだけでなくインフラ構成とビジネスコンテキストも理解した上で脆弱性を推論する「AWS Contiuum」発表。特定のAIモデルに依存せず
-  - https://www.publickey1.jp/blog/26/awsaws_contiuumai.html
-- AWS、AIエージェントがリポジトリを自動スキャンして技術的負債を指摘してくれる「AWS Transform – continuous modernization」プレビュー公開
-  - https://www.publickey1.jp/blog/26/awsaiaws_transform_continuous_modernization.html
 - Orca Botsが良さそう、何ができるのか
   - https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro
-- Reactはここまで変わった！ メモ化・Effect・アニメーションの最新事情
-  - https://ics.media/entry/261119/
-- バイブコーディングのUIを速くする技術12選。Linear・Notion・Raycastのような操作性を実装する
-  - https://koiyal.com/blog/vibe-coding-fast-ui-libraries-12
-- worktreeで並行作業中のエージェントを止めずに、親リポジトリで動作確認する
-  - https://zenn.dev/ncdc/articles/7199d618ad4c87
-- AWS WAF の新料金（simplified pricing）と旧料金を試算して比べてみた
-  - https://dev.classmethod.jp/articles/aws-waf-simplified-pricing-estimate/
-- MCP公開から2周年！MCPサーバーでスキルも配布できる「Skills over MCP」が、Claudeでパブリックベータとして登場
-  - https://gamemakers.jp/article/2026_11_25_151764/
-- パスワード管理アプリ「Bitwarden」がWindows 11/macOSのパスキー機能と統合
-  - https://forest.watch.impress.co.jp/docs/news/2159319.html
-- 日本人の“相づちと間”を再現した会話AI「Haru-4B」を国内ベンチャーが無償公開。Sidon活用。電話で会話できる（生成AIクローズアップ）
-  - https://www.techno-edge.net/article/2026/11/26/5819.html
 - gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証
   - https://tech.findy.co.jp/entry/2026/11/27/070000
-- ウクライナ、日本政府の支援で世界銀行から４億５０００万ドルを受領
-  - https://www.ukrinform.jp/rubric-economy/4189192-ukuraina-ri-ben-zheng-funo-zhi-yuande-shi-jie-yin-xingkarayiwandoruwo-shou-ling.html
 - 週末にまとめていたチェーン注油が、出勤前の玄関先で済むようになった
   - https://www.lifehacker.jp/article/machi-ya-cha-additional5-948277/
 - 名医がすすめる「本当に効く漢方薬」の実名 インフル、ノロ、風邪、頭痛、整腸、不眠…副作用が少なく万病に効果
   - https://l.smartnews.com/m-8Vkh8836/xv00IF
-- MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表
-  - https://www.publickey1.jp/blog/26/mcp39.html
 - 正統派欧風カレーやカレーつけ麺など、カレー好きにははずせないお店が続々登場
   - https://magazine.tabelog.com/articles/510773
-- ソフトウェアファクトリのオーケストレーター、taisanを公開した
-  - https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46
 - Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ
   - https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup
-- GRILLER｜耳付きボウル
-  - https://koyosoko.com/products/griller?variant=67343584133195
-- 墨縅｜呑水
-  - https://koyosoko.com/products/sumiodoshi-5
-- お使いのGoogle Pixelの機能がさらに進化。2026年11月版「Pixel Drop」+α
-  - https://jetstream.blog/2026/11/30/pixel-drop-november-2026-dm/
-- ゼロから開発された新しいブラウザー「Ladybird」を試す
-  - https://japan.zdnet.com/article/35255359/
 - 完全オフライン、無制限、53言語対応。「日本発の翻訳AI」無償公開から数日、ゲーマー向けツールも続々登場
   - https://www.gamespark.jp/article/2026/11/09/174651.html?utm_source=gamespark.jp&utm_medium=article&utm_content=linkcard_8N88DY4T
 - 映画『我々は宇宙人』〈小夏版予告〉解禁！公開初日の9月25日（金）から『我々は宇宙人』展の開催が決定！
   - https://nothingnew.film/wearealiens/
+- webアプリケーションへの攻撃を体系的に理解したかった
+  - https://zenn.dev/wwwave/articles/093f8a5cd81015
+- 日本製の優遇「絶対反対する」 フランス産業相がEUの域内EV法案で、英紙FTに明言
+  - https://www.sankei.com/article/20261202-FOSJGQI2WFJQZLJO6ESQUZICBA/?outputType=asynd
+- '[アップデート] AWS IAM for agentsが発表されました！ #AWSreInvent'
+  - https://dev.classmethod.jp/articles/aws-iam-for-agents-preview/
+- 踏み台 EC2 を使い捨てにしてメンテナンスを減らす
+  - https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2
+- フィナンシェ
+  - https://www.capsulemonster.net/?mode=grp&gid=1261034
+- '[アップデート] インストール前に悪意あるパッケージをブロックできるAWS Continuum for software supply chainがパブリックプレビューで発表されました
+  - https://dev.classmethod.jp/articles/2026-12-02-continuum-software-supply-chain-public-preview/
+- GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話
+  - https://l.smartnews.com/m-90lhTETC/Yiw2PT
+- 独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門
+  - https://azukiazusa.dev/blog/tanstack-oracles/
+- 一生モノのフライパン 美味しさと安心を。
+  - https://ku-bell.com/pages/lp02?utm_source=google&utm_medium=dg&utm_campaign=retage&utm_term=&utm_content=img&gad_source=1&gad_campaignid=24571121160&gbraid=0AAAAABvfxaWeBddKlXz0gIdmuPeRD28a1&gclid=Cj0KCQiAic_YBhDZARIsAK9OqTsnufdnViI-u0C4g3cv24N96zoxWEouEpIoOOkYCrGHIsIBqdu8hV8aAnNXEALw_wcB
+- 『Maiden Blood』2027年4月よりアニメイズム枠で放送決定、キービジュアル第1弾＆PV第1弾公開！ 追加声優に木野日菜さん・小清水亜美さん・三宅健太さん
+  - https://www.animatetimes.com/news/details.php?id=1796528967
+- 'pnpm 12.26 の aqua: プロトコルで gh や jq を devDependencies として管理する'
+  - https://azukiazusa.dev/blog/pnpm-aqua-protocol-dev-dependencies
+- 世界の武器収益、過去最高に 日本２３％増、「最も力強い成長」
+  - https://www.jiji.com/sp/article?k=2026120700202&g=int
+- スペースX「ファルコン9」退役で日本に商機 H3、カイロスは世界の打ち上げ需要をつかめるか？
+  - https://jbpress.ismedia.jp/articles/-/98156
+- AWS Context をマネジメントコンソールでひと通り触ってみた
+  - https://zenn.dev/aws_japan/articles/f150a96c913d8a
+- ヤンマーがノルウェーの養殖設備大手を約1,000億円で買収。その技術は日本の水産業をどう変える？
+  - https://wired.jp/article/yanmar-acquires-akva-group-norwegian-aquaculture-technology/
+- ハッカーが佐川急便への不正アクセスで「2,100万件の配送情報」窃取・販売を主張も偽造データの疑い 61件・配送履歴271件を独自検証、9月の漏洩事案と対象期間が異なる
+  - https://rocket-boys.co.jp/security-measures-lab/sagawa-21m-fake-data-sale-claim-analysis-202612/
