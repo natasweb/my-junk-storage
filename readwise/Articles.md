@@ -74,15 +74,19 @@
   - https://ku-bell.com/pages/lp02?utm_source=google&utm_medium=dg&utm_campaign=retage&utm_term=&utm_content=img&gad_source=1&gad_campaignid=24571121160&gbraid=0AAAAABvfxaWeBddKlXz0gIdmuPeRD28a1&gclid=Cj0KCQiAic_YBhDZARIsAK9OqTsnufdnViI-u0C4g3cv24N96zoxWEouEpIoOOkYCrGHIsIBqdu8hV8aAnNXEALw_wcB
 - 『Maiden Blood』2027年4月よりアニメイズム枠で放送決定、キービジュアル第1弾＆PV第1弾公開！ 追加声優に木野日菜さん・小清水亜美さん・三宅健太さん
   - https://www.animatetimes.com/news/details.php?id=1796528967
-- 'pnpm 12.26 の aqua: プロトコルで gh や jq を devDependencies として管理する'
-  - https://azukiazusa.dev/blog/pnpm-aqua-protocol-dev-dependencies
-- 世界の武器収益、過去最高に 日本２３％増、「最も力強い成長」
-  - https://www.jiji.com/sp/article?k=2026120700202&g=int
-- スペースX「ファルコン9」退役で日本に商機 H3、カイロスは世界の打ち上げ需要をつかめるか？
-  - https://jbpress.ismedia.jp/articles/-/98156
 - AWS Context をマネジメントコンソールでひと通り触ってみた
   - https://zenn.dev/aws_japan/articles/f150a96c913d8a
-- ヤンマーがノルウェーの養殖設備大手を約1,000億円で買収。その技術は日本の水産業をどう変える？
-  - https://wired.jp/article/yanmar-acquires-akva-group-norwegian-aquaculture-technology/
-- ハッカーが佐川急便への不正アクセスで「2,100万件の配送情報」窃取・販売を主張も偽造データの疑い 61件・配送履歴271件を独自検証、9月の漏洩事案と対象期間が異なる
-  - https://rocket-boys.co.jp/security-measures-lab/sagawa-21m-fake-data-sale-claim-analysis-202612/
+- 『星辰已遠』誰もいない謎の建造物を旅する一人称視点アクションが公開。目的も世界観も何もかもが不明な不思議な雰囲気のゲーム
+  - https://www.famitsu.com/article/202612/96368
+- 日韓製部品の「欧州製」扱い提案＝ＥＵ議長国アイルランド
+  - https://www.reuters.com/jp/markets/commodities/DOBOY7SRG5OP3CT5Y4453A4SVE-2026-12-07/
+- Claude Code更新 自動圧縮400K・REVIEW.md【11/27〜12/3】
+  - https://blog.serverworks.co.jp/2026/12/07/190000
+- AWSが警告、AIエージェントがMCPサーバーを狙い約13分で94の操作を実行
+  - https://l.smartnews.com/m-91xTqBvq/puAPgo
+- 【基本の鍋レシピ②】胡麻やにんにくの風味が食欲をそそる「鶏団子とごぼうの味噌鍋」は、汁ごと飲み干したくなる旨さ
+  - https://dancyu.jp/recipe/2026_00011099.html
+- GitHub ActionsのWorkflow Dependency Lockfileで依存関係を安全に管理する
+  - https://techblog.ap-com.co.jp/entry/2026/12/08/101010
+- PowerShell で AWS Emulator を動かしてみた
+  - https://blog.serverworks.co.jp/using-emulator-with-powershell
