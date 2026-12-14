@@ -60,3 +60,25 @@
   - https://www.dreamnews.jp/press/0000371284
 - えのき豚団子と白菜と春雨の旨塩鍋🍲
   - https://www.kurashiru.com/recipe_cards/9c66f590-880f-4e16-a2e2-19c80a822c7e
+- 山本ゆりさんの絶品「エビと鶏肉のマカロニグラタン」レシピ。ラクにつくれてリッチな味わい
+  - https://esse-online.jp/articles/-/39108
+- 【調理家電編】プロと編集部が選ぶ“今年の顔”──家電批評ベストバイ・オブ・ザ・イヤー2026
+  - https://360life.shinyusha.co.jp/articles/-/56901
+- '賛否分かれる「武器耐久度」を逆手に取った！あえて剣を折ることが攻略のカギになる中国武術アクション『Sword Sage: Awakening（猿公剣）』開発者にインタビュー'
+  - https://www.gamespark.jp/article/2026/12/13/176085.html
+- 麻婆豆腐の名店・陳麻婆豆腐がアニメ「刃牙道」とコラボ / デカ盛り肉グルメ
+  - https://getnews.jp/archives/3761382
+- 【Nx入門】Reactで簡単にmonorepoの設定をする方法
+  - https://qiita.com/cheez921/items/1dba66ff257b46e8a3fe
+- ラーメンライター井手隊長の美味しかったラーメン月間ベスト5（2026年11月）|ガジェット通信 GetNews
+  - https://getnews.jp/archives/3761349
+- MCP サーバーから Claude Code に skill を配る Skills extension の仕組みと使い方
+  - https://dev.classmethod.jp/articles/mcp-skills-extension-claude-code/
+- 世界滅亡が予言された1999年、人はなぜ幻想に救いを求めるのか。若者たちの孤独と実存的不安を描くADV『世界滅亡共有幻想マミヤ』を今こそ遊んでみよう
+  - https://automaton-media.com/articles/special-column/20261213-484752/
+- 【アキバグルメ】伝説の回転寿司屋「もりもり寿し」秋葉原UDX店で食べる方法とルール
+  - https://getnews.jp/archives/3761726
+- 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた
+  - https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop
+- 「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】
+  - https://l.smartnews.com/m-92TWMtYQ/USuvuU
