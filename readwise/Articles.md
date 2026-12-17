@@ -50,14 +50,8 @@
   - https://zenn.dev/aws_japan/articles/f150a96c913d8a
 - Claude Code更新 自動圧縮400K・REVIEW.md【11/27〜12/3】
   - https://blog.serverworks.co.jp/2026/12/07/190000
-- AWSが警告、AIエージェントがMCPサーバーを狙い約13分で94の操作を実行
-  - https://l.smartnews.com/m-91xTqBvq/puAPgo
-- GitHub ActionsのWorkflow Dependency Lockfileで依存関係を安全に管理する
-  - https://techblog.ap-com.co.jp/entry/2026/12/08/101010
 - PowerShell で AWS Emulator を動かしてみた
   - https://blog.serverworks.co.jp/using-emulator-with-powershell
-- 日本の光トランシーバー半導体市場：AIネットワーキングと半導体フォトニクスにおける次なる成長領域
-  - https://www.dreamnews.jp/press/0000371284
 - えのき豚団子と白菜と春雨の旨塩鍋🍲
   - https://www.kurashiru.com/recipe_cards/9c66f590-880f-4e16-a2e2-19c80a822c7e
 - 山本ゆりさんの絶品「エビと鶏肉のマカロニグラタン」レシピ。ラクにつくれてリッチな味わい
@@ -68,8 +62,6 @@
   - https://www.gamespark.jp/article/2026/12/13/176085.html
 - 麻婆豆腐の名店・陳麻婆豆腐がアニメ「刃牙道」とコラボ / デカ盛り肉グルメ
   - https://getnews.jp/archives/3761382
-- 【Nx入門】Reactで簡単にmonorepoの設定をする方法
-  - https://qiita.com/cheez921/items/1dba66ff257b46e8a3fe
 - ラーメンライター井手隊長の美味しかったラーメン月間ベスト5（2026年11月）|ガジェット通信 GetNews
   - https://getnews.jp/archives/3761349
 - MCP サーバーから Claude Code に skill を配る Skills extension の仕組みと使い方
@@ -80,5 +72,11 @@
   - https://getnews.jp/archives/3761726
 - 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた
   - https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop
-- 「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】
-  - https://l.smartnews.com/m-92TWMtYQ/USuvuU
+- OneCLI - The Vault for AI Agents
+  - https://onecli.sh/
+- フレンチのシェフが大好きなまかない料理「マカロニグラタン」｜料理通信
+  - https://r-tsushin.com/recipe/rescue_milk_le_bourguignon/
+- APIキーをAIに渡さずに外部操作させる革命。Google DeepMind講演「Gemini Managed Agents」完全解説【リモートサンドボックス・2つの状態管理・Egress
+  - https://l.smartnews.com/m-94XstSDe/QeOfjY
+- 「Dockerってつまり何なの！？」「VirtualBoxとの違いは？」Dockerはパソコンのアパートだ！
+  - https://zenn.dev/b_tm/articles/978c04a8a8d57e
